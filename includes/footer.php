@@ -7,7 +7,7 @@
 </aside>
 <footer>
   <p>Ereteti Dairy Sacco, PO Box 4021, Ngong.</p>
-  <p>Site built by Gavin Abuto, DBT Year 1, <?php echo date('Y'); ?>.</p>
+  <p>Site built by Jerry Mudoola, DBT Year 1, <?php echo date('Y'); ?>.</p>
 </footer>
 </body>
 </html>
